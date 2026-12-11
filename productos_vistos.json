@@ -466,7 +466,7 @@
       "precio_original": "$309.990",
       "fuente": "https://cluboferta.cl/cajas-danadas-cluboferta/",
       "visto_por_primera_vez": "2026-11-24T14:42:38+00:00",
-      "activo": true
+      "activo": false
     },
     "https://cluboferta.cl/producto/piso-de-bar-metal-tolix-2/": {
       "nombre": "REACONDICIONADO | Piso De Bar Metal Tolix",
@@ -482,7 +482,7 @@
       "precio_original": "$39.990",
       "fuente": "https://cluboferta.cl/categoria-reacondicionados/",
       "visto_por_primera_vez": "2026-11-24T19:37:36+00:00",
-      "activo": true
+      "activo": false
     },
     "https://cluboferta.cl/producto/silla-de-oficina-cromwell-pu/": {
       "nombre": "REACONDICIONADO | Silla De Oficina Cromwell Pu",

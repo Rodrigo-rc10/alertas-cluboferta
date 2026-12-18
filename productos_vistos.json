@@ -626,7 +626,7 @@
       "precio_original": "$24.990",
       "fuente": "https://cluboferta.cl/categoria-reacondicionados/",
       "visto_por_primera_vez": "2026-12-16T06:40:32+00:00",
-      "activo": true
+      "activo": false
     },
     "https://cluboferta.cl/producto/sombrilla-quitasol-lateral-diametro-3-metros-beige-reacondicionado/": {
       "nombre": "REACONDICIONADO | Sombrilla Quitasol Lateral Diámetro 3 Metros...",
@@ -634,7 +634,7 @@
       "precio_original": "$49.990",
       "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-hogar/",
       "visto_por_primera_vez": "2026-12-16T06:40:32+00:00",
-      "activo": true
+      "activo": false
     }
   },
   "fuentes": [

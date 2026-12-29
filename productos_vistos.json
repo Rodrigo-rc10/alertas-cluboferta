@@ -514,7 +514,7 @@
       "precio_original": "$54.990",
       "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-hogar/",
       "visto_por_primera_vez": "2026-11-24T19:37:36+00:00",
-      "activo": true
+      "activo": false
     },
     "https://cluboferta.cl/producto/reacondicionado-silla-de-terraza-maceio/": {
       "nombre": "REACONDICIONADO | Silla De Terraza Maceio",
@@ -542,11 +542,11 @@
     },
     "https://cluboferta.cl/producto/sofa-cama-77x135x93-cm-beige-reacondicionado/": {
       "nombre": "REACONDICIONADO | Sofa Cama 77X135X93 Cm Beige – Reacond...",
-      "precio": "$103.000",
+      "precio": "$164.000",
       "precio_original": "$384.990",
       "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-hogar/",
       "visto_por_primera_vez": "2026-11-24T19:37:36+00:00",
-      "activo": false
+      "activo": true
     },
     "https://cluboferta.cl/producto/reacondicionado-silla-de-oficina-de-malla-con-reposa-brazos/": {
       "nombre": "REACONDICIONADO | Silla De Oficina De Malla Con Reposa Brazos",
@@ -590,11 +590,11 @@
     },
     "https://cluboferta.cl/producto/piso-de-bar-doncic-cafe-reacondicionado/": {
       "nombre": "REACONDICIONADO | Piso de Bar Doncic Café – Reacondicionado",
-      "precio": "$18.000",
+      "precio": "$30.000",
       "precio_original": "$119.990",
       "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-hogar/",
       "visto_por_primera_vez": "2026-11-24T21:27:41+00:00",
-      "activo": false
+      "activo": true
     },
     "https://cluboferta.cl/producto/reacondicionado-silla-alta-bar-orlando-t-all-black/": {
       "nombre": "REACONDICIONADO | Silla Alta Bar Orlando T – All Black",
@@ -626,7 +626,7 @@
       "precio_original": "$24.990",
       "fuente": "https://cluboferta.cl/categoria-reacondicionados/",
       "visto_por_primera_vez": "2026-12-16T06:40:32+00:00",
-      "activo": false
+      "activo": true
     },
     "https://cluboferta.cl/producto/sombrilla-quitasol-lateral-diametro-3-metros-beige-reacondicionado/": {
       "nombre": "REACONDICIONADO | Sombrilla Quitasol Lateral Diámetro 3 Metros...",
@@ -634,7 +634,167 @@
       "precio_original": "$49.990",
       "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-hogar/",
       "visto_por_primera_vez": "2026-12-16T06:40:32+00:00",
-      "activo": false
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/mesa-de-terraza-de-vidrio-y-acero-grande/": {
+      "nombre": "REACONDICIONADO | Mesa De Terraza De Vidrio Y Acero Grande",
+      "precio": "$16.000",
+      "precio_original": "$29.990",
+      "fuente": "https://cluboferta.cl/categoria-reacondicionados/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/mini-mesa-de-ping-pong-portatil-azul-reacondicionado/": {
+      "nombre": "REACONDICIONADO | Mini Mesa de Ping Pong Portátil Azul",
+      "precio": "$26.000",
+      "precio_original": "$44.990",
+      "fuente": "https://cluboferta.cl/categoria-reacondicionados/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/piscina-rectangular-estructura-con-filtro-4-0m2-0m99cm/": {
+      "nombre": "REACONDICIONADO | Piscina Rectangular Estructura Con Filtro 4....",
+      "precio": "$171.000",
+      "precio_original": "$199.990",
+      "fuente": "https://cluboferta.cl/categoria-reacondicionados/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/piso-bar-con-espaldar-acolchado-cafe/": {
+      "nombre": "REACONDICIONADO | Piso Bar Con Espaldar Acolchado Café",
+      "precio": "$25.000",
+      "precio_original": "$39.990",
+      "fuente": "https://cluboferta.cl/categoria-reacondicionados/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/piso-taburete-bar-estilo-nordico-base-metal-negro/": {
+      "nombre": "REACONDICIONADO | Piso Taburete Bar Estilo Nordico Base Metal ...",
+      "precio": "$12.000",
+      "precio_original": "$29.990",
+      "fuente": "https://cluboferta.cl/categoria-reacondicionados/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/silla-bar-round-2/": {
+      "nombre": "REACONDICIONADO | Silla Bar Round",
+      "precio": "$12.000",
+      "precio_original": "$19.990",
+      "fuente": "https://cluboferta.cl/categoria-reacondicionados/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/silla-terciopelo-vintage-2/": {
+      "nombre": "REACONDICIONADO | Silla Terciopelo Vintage",
+      "precio": "$15.000",
+      "precio_original": "$29.990",
+      "fuente": "https://cluboferta.cl/categoria-reacondicionados/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/berger-classic-negro-convertible-2/": {
+      "nombre": "REACONDICIONADO | Berger Classic Negro Convertible",
+      "precio": "$81.000",
+      "precio_original": "$124.990",
+      "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-hogar/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/silla-comedor-sitial-cromwell-cafe/": {
+      "nombre": "REACONDICIONADO | Silla Comedor Sitial Cromwell Café.",
+      "precio": "$23.000",
+      "precio_original": "$73.990",
+      "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-hogar/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/sombrilla-quitasol-con-iluminacion-solar-beige-reacondicionado/": {
+      "nombre": "REACONDICIONADO | Sombrilla Quitasol Con Iluminación Solar Bei...",
+      "precio": "$24.000",
+      "precio_original": "$89.990",
+      "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-hogar/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/bicicleta-spinning-k100-azul-reacondicionado/": {
+      "nombre": "REACONDICIONADO | Bicicleta Spinning K100 Azul – Reacond...",
+      "precio": "$44.000",
+      "precio_original": "$109.990",
+      "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-deporte/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/bicicleta-spinning-k100-morado-reacondicionado/": {
+      "nombre": "REACONDICIONADO | Bicicleta Spinning K100 Morado – Reaco...",
+      "precio": "$42.000",
+      "precio_original": "$154.990",
+      "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-deporte/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/bicicleta-spinning-pro-k300-verde-monitor-lcd-volante-inercia-6-kg-reacondicionado/": {
+      "nombre": "REACONDICIONADO | Bicicleta Spinning Pro K300 Verde Monitor Lc...",
+      "precio": "$40.000",
+      "precio_original": "$199.990",
+      "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-deporte/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/reacondicionado-pedalera-atletis-fit-t1-volante-rotacion-1kg-negro/": {
+      "nombre": "REACONDICIONADO | Pedalera Atletis Fit T1 volante rotación 1kg...",
+      "precio": "$13.000",
+      "precio_original": "$44.990",
+      "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-deporte/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/reacondicionado-toldo-comedor-camping-instantaneo-plegable-3-05-x-3-05-mts/": {
+      "nombre": "REACONDICIONADO | Toldo Comedor Camping Instantáneo Plegable 3...",
+      "precio": "$32.000",
+      "precio_original": "$119.990",
+      "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-deporte/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/reacondicionado-silla-de-oficina-autonomy-max-negro/": {
+      "nombre": "REACONDICIONADO | Silla De Oficina Autonomy Max – Negro",
+      "precio": "$22.000",
+      "precio_original": "$79.990",
+      "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-otros/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/sillon-gerencial-praga-reacondicionado/": {
+      "nombre": "REACONDICIONADO | Sillón Gerencial Praga – Reacondicionado",
+      "precio": "$36.000",
+      "precio_original": "$134.990",
+      "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-otros/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/toldo-comedor-camping-instantaneo-3-5-x-3-5-mts-reacondicionado/": {
+      "nombre": "REACONDICIONADO | Toldo Comedor Camping Instantáneo 3.5 x 3.5 ...",
+      "precio": "$55.000",
+      "precio_original": "$99.990",
+      "fuente": "https://cluboferta.cl/coleccion/reacondicionados-para-otros/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/juego-de-comedor-terraza-7-personas-toscana-pe-cafe-precio-remate-packaging-danado/": {
+      "nombre": "JUEGO DE COMEDOR TERRAZA 7 PERSONAS TOSCANA PE RATTAN CAFÉ Caj...",
+      "precio": "$247.000",
+      "precio_original": "$1.009.990",
+      "fuente": "https://cluboferta.cl/cajas-danadas-cluboferta/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
+    },
+    "https://cluboferta.cl/producto/sofa-cama-3-cuerpos-beige-216x106x91cm-almacenaje-precio-remate-packaging-danado/": {
+      "nombre": "Sofá Seccional Cama 3 cuerpos Beige 216x106x91cm con Almacenaj...",
+      "precio": "$230.000",
+      "precio_original": "$909.990",
+      "fuente": "https://cluboferta.cl/cajas-danadas-cluboferta/",
+      "visto_por_primera_vez": "2026-12-29T22:45:32+00:00",
+      "activo": true
     }
   },
   "fuentes": [
